@@ -7,5 +7,6 @@ document.getElementById("tombol").addEventListener("click", () => {
         document.getElementById("nama").value = "";
         document.getElementById("email").value = "";
         document.getElementById("pesan").value = "";
+        reload();
     },1);
 })
