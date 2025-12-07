@@ -367,7 +367,9 @@ footer {
 
 @media (min-width: 360px) and (max-width: 767px)  {
 
-
+  main{
+    margin: 80px;
+  }
   .Skills-dalem {
     flex-wrap: wrap;
   width: 300px;
@@ -376,6 +378,10 @@ footer {
 
   .project {
     margin-top: 180rem;
+  }
+
+  .contact {
+    justify-self: center;
   }
 
     .contact-isi {
@@ -389,7 +395,7 @@ footer {
   padding: 24px 20px;
   border-radius: 18px;
   display: inline-block;
-  width: 300px;
+  width: 250px;
   height: 350px;
   margin-top: 3rem;
 }
@@ -406,6 +412,7 @@ footer {
   box-shadow: 0 0 15px 5px rgba(93, 93, 255, 0.6);
   transition: all 0.3s ease;
 }
+
   
 }
 
