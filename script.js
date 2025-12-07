@@ -1,6 +1,4 @@
-// const nama = document.querySelector();
-// const email = document.querySelector();
-// const messege = document.querySelector();
+
 
 document.getElementById("tombol").addEventListener("click", () => {
     setTimeout(()=> {
