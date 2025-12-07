@@ -366,9 +366,6 @@ footer {
 
 
 @media (min-width: 360px) and (max-width: 767px)  {
-  * {
-    border: solid 1px red;
-  }
 
 
   .Skills-dalem {
@@ -413,10 +410,6 @@ footer {
 }
 
 @media (min-width: 768px) and (max-width: 1024px) {
-  * {
-    border: solid 1px red;
-  }
-
   .card-skills {
     margin-top: 50px;
   padding: 20px;
